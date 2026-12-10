@@ -1,0 +1,17 @@
+TypeDuck for HarmonyOS
+======================
+
+This HAP contains a compiled Cantonese lexicon derived from the TypeDuck
+project and the TypeDuck schema repository.
+
+Upstream:
+- TypeDuck-Android (GPL-3.0): https://github.com/TypeDuck-HK/TypeDuck-Android
+- TypeDuck-Mac / CoreIME: https://github.com/TypeDuck-HK/TypeDuck-Mac
+- TypeDuck schema (CC-BY-4.0): https://github.com/TypeDuck-HK/schema
+- TypeDuck-Web (BSD-3-Clause): https://github.com/TypeDuck-HK/TypeDuck-Web
+
+This community port is distributed under GPL-3.0-or-later. See the project
+LICENSE and docs/NOTICE.md for full attribution.
+
+TypeDuck and 打得粵拼輸入法 are names of the original project. This is not an
+official HarmonyOS release by The Education University of Hong Kong.

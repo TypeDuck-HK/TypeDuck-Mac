@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "TypeDuck Cantonese input method"
+    },
+    {
+      "name": "entry_desc",
+      "value": "TypeDuck settings and keyboard test"
+    },
+    {
+      "name": "ime_label",
+      "value": "TypeDuck 打得粵拼輸入法"
+    },
+    {
+      "name": "ime_desc",
+      "value": "Cantonese Jyutping input method with minority language prompts"
+    },
+    {
+      "name": "subtype_jyutping",
+      "value": "TypeDuck 粵拼"
+    },
+    {
+      "name": "subtype_abc",
+      "value": "TypeDuck ABC"
+    },
+    {
+      "name": "permission_vibrate_reason",
+      "value": "Provide key press haptic feedback"
+    }
+  ]
+}

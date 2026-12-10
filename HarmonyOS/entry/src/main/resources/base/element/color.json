@@ -1,0 +1,36 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#F6F1E7"
+    },
+    {
+      "name": "brand",
+      "value": "#DEAA3B"
+    },
+    {
+      "name": "brand_dark",
+      "value": "#B88524"
+    },
+    {
+      "name": "page_background",
+      "value": "#F6F1E7"
+    },
+    {
+      "name": "key_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "keyboard_background",
+      "value": "#D6D9DE"
+    },
+    {
+      "name": "text_primary",
+      "value": "#1A1E24"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#7B8490"
+    }
+  ]
+}

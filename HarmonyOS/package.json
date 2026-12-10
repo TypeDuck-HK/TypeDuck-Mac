@@ -1,0 +1,26 @@
+{
+  "name": "typeduck-harmony-tests",
+  "version": "1.0.0",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "db": "python tools/build_database.py",
+    "test:engine": "tsx --experimental-sqlite tests/engine.test.ts",
+    "test:session": "tsx --experimental-sqlite tests/session.test.ts",
+    "test:quality": "tsx --experimental-sqlite tests/quality.test.ts",
+    "typecheck": "tsc -p tsconfig.test.json --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "GPL-3.0-or-later",
+  "description": "Node-based tests for the TypeDuck HarmonyOS port",
+  "dependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  },
+  "private": true
+}

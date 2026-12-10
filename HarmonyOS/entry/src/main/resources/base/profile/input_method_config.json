@@ -1,0 +1,11 @@
+{
+  "subtypes": [
+    {
+      "icon": "$media:app_icon",
+      "id": "typeduck_jyutping",
+      "label": "$string:subtype_jyutping",
+      "locale": "zh-HK",
+      "mode": "lower"
+    }
+  ]
+}

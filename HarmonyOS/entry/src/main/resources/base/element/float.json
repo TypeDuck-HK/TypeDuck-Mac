@@ -1,0 +1,16 @@
+{
+  "float": [
+    {
+      "name": "keyboard_height",
+      "value": "292vp"
+    },
+    {
+      "name": "key_radius",
+      "value": "8vp"
+    },
+    {
+      "name": "page_horizontal_padding",
+      "value": "20vp"
+    }
+  ]
+}

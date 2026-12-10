@@ -1,0 +1,9 @@
+{
+  "name": "entry",
+  "version": "2.0.0",
+  "description": "TypeDuck HarmonyOS entry module",
+  "main": "",
+  "author": "TypeDuck HarmonyOS port contributors",
+  "license": "GPL-3.0-or-later",
+  "dependencies": {}
+}
